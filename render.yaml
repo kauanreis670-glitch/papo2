@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: papo
+    runtime: node
+    buildCommand: npm --prefix frontend install && npm --prefix frontend run build && npm --prefix backend install
+    startCommand: node backend/server.js
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        sync: false # cole aqui a connection string do Neon no painel do Render
+      - key: TURN_URL
+        sync: false
+      - key: TURN_SECRET
+        sync: false

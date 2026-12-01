@@ -1,0 +1,1 @@
+{"name":"papo-backend","type":"module","version":"0.1.0","scripts":{"start":"node server.js","dev":"node --watch server.js"},"dependencies":{"@neondatabase/serverless":"^1.2.2","bcryptjs":"^2.4.3","cookie":"^1.0.2","cookie-parser":"^1.4.7","express":"^5.1.0","express-rate-limit":"^7.5.0","helmet":"^8.1.0","pg":"^8.13.0","socket.io":"^4.8.0","ws":"^8.23.1"}}
